@@ -1,0 +1,69 @@
+﻿# dependencies and build output
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+.vitest/
+playwright-report/
+test-results/
+blob-report/
+.cache/
+.mongodb-memory-server/
+
+# environment files: never commit real values (only *.example files with placeholders)
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# secrets and keys
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials*.json
+
+# logs and OS/editor files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.idea/
+
+# Local backups and temporary diagnostic files
+*.backup
+eslint-debug.txt
+lint-result.txt
+/cd
+/npx
+/type
+
+# Local project backups
+/backups/
+
+
+# Editor and implementation backups
+*.bak*
+*.staff-backup
+
+# Local development snapshots
+/day1-owner-onboarding-source.txt
+/hostelhub-context.txt
+/phase-3-current-source.txt
+/phase-3-supplementary-source.txt
+/step-9-implementation-source.txt
+
+# Local implementation scripts
+/hostelhub-staff-frontend-batch.ps1
+/hostelhub-staff-frontend-batch-fixed.ps1
+# Local diagnostics and accidental PowerShell files
+/eslint-debug.txt
+/lint-result.txt
+/cd
+/npx
+/type
+
+# Local package/config backups
+/package.json.backup

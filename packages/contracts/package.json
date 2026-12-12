@@ -1,0 +1,30 @@
+{
+  "name": "@hostelhub/contracts",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Shared API contracts (zod schemas and types) for HostelHub",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "vitest": "5.0.5"
+  },
+  "hostelhub": {
+    "dependencyVersionStatus": "PINNED to the versions installed on 2026-10-20. Pinned is not verified: confirm with npm run check."
+  }
+}

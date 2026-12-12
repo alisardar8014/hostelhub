@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "rootDir": "src",
+    "outDir": "dist",
+    "sourceMap": true,
+    "paths": {
+      "@hostelhub/contracts": ["../packages/contracts/dist/index.d.ts"]
+    }
+  },
+  "include": ["src"]
+}

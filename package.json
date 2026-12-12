@@ -1,0 +1,47 @@
+{
+  "name": "hostelhub",
+  "version": "0.0.0",
+  "private": true,
+  "description": "HostelHub - multi-tenant hostel-management SaaS platform",
+  "type": "module",
+  "workspaces": [
+    "Backend",
+    "Frontend",
+    "packages/contracts"
+  ],
+  "engines": {
+    "node": ">=24 <25",
+    "npm": ">=10"
+  },
+  "scripts": {
+    "verify:deps": "node scripts/verify-deps.mjs",
+    "pin:deps": "node scripts/pin-deps.mjs",
+    "build": "npm run build -w @hostelhub/contracts && npm run build -w @hostelhub/api && npm run build -w @hostelhub/web",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "npm run test --workspaces --if-present",
+    "test:integration": "npm run test:integration -w @hostelhub/api",
+    "test:e2e": "npm run test:e2e -w @hostelhub/web",
+    "check": "npm run format:check && npm run lint && npm run typecheck && npm test",
+    "dev:api": "npm run dev -w @hostelhub/api",
+    "dev:web": "npm run dev -w @hostelhub/web"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.5",
+    "@types/node": "24.19.2",
+    "eslint": "9.39.5",
+    "globals": "17.13.0",
+    "prettier": "3.9.10",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.75.0",
+    "vite": "8.3.4"
+  },
+  "hostelhub": {
+    "dependencyVersionStatus": "PINNED to the versions installed on 2026-10-20. Pinned is not verified: confirm with npm run check."
+  },
+  "overrides": {
+    "mongodb-memory-server-core": {}
+  }
+}
